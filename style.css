@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    background: linear-gradient(to right, rgb(80, 80, 216), rgb(98, 9, 98), rgb(52, 51, 51));
+}
+
+h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#result {
+    margin-top: 10px;
+    color: yellow;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+#form-layout {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px;
+    gap: 20px;
+}
+
+#fname,
+#lname,
+#email,
+#btn {
+    width: 300px;
+    height: 35px;
+    box-sizing: border-box;
+}
+
+#txt {
+    box-sizing: border-box;
+    width: 300px;
+    height: 150px;
+}
